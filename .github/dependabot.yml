@@ -12,8 +12,9 @@ updates:
       - python
     groups:
       test-deps:
-        patterns:
-          - "*"
+        update-types:
+          - "minor"
+          - "patch"
 
   - package-ecosystem: github-actions
     directory: /
@@ -29,5 +30,6 @@ updates:
       - github-actions
     groups:
       actions:
-        patterns:
-          - "*"
+        update-types:
+          - "minor"
+          - "patch"
